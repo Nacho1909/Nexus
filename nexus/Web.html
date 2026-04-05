@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Systems Architects - Telegram & Web Engineering</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #020617; --accent: #8b5cf6; } 
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg); color: #fff; }
+        h1, h2, h3, .font-space { font-family: 'Space Grotesk', sans-serif; }
+        
+        .glass-card { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); transition: all 0.4s ease; }
+        .glass-card:hover { border-color: var(--accent); box-shadow: 0 0 40px rgba(139, 92, 246, 0.1); transform: translateY(-2px); }
+        
+        .marquee { display: flex; overflow: hidden; user-select: none; gap: 2rem; mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent); }
+        .marquee-content { flex-shrink: 0; display: flex; justify-content: space-around; min-width: 100%; gap: 3rem; animation: scroll 25s linear infinite; }
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+
+        .bento-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 300px); gap: 1.5rem; }
+        @media (max-width: 768px) { .bento-grid { grid-template-columns: 1fr; grid-template-rows: auto; } }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Background Glows -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-30">
+        <div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-violet-600/20 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-purple-600/10 blur-[120px] rounded-full"></div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="fixed top-0 w-full z-50 p-6 flex justify-center">
+        <div class="glass-card px-8 py-3 rounded-2xl flex items-center gap-12">
+            <div class="text-xl font-bold tracking-tighter uppercase font-space text-white">NEXUS<span class="text-violet-500 font-light italic">SYSTEMS</span></div>
+            <div class="hidden md:flex gap-8 text-[10px] font-black tracking-[0.2em] opacity-40 uppercase">
+                <a href="#solutions" class="hover:text-violet-500">Servicios</a>
+                <a href="#process" class="hover:text-violet-500">Método</a>
+            </div>
+            <div class="flex gap-2">
+                <a href="https://t.me/Nexus_systems1" class="bg-violet-600 px-4 py-2 rounded-lg text-[10px] font-black hover:bg-violet-500 transition uppercase">Telegram</a>
+                <a href="mailto:nachorossi1906@gmail.com" class="border border-violet-500/50 px-4 py-2 rounded-lg text-[10px] font-black hover:bg-violet-500 transition uppercase">Email</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="min-h-screen flex flex-col items-center justify-center text-center px-6 pt-20" data-aos="fade-up">
+        <div class="px-4 py-1.5 rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-400 text-[10px] font-bold uppercase tracking-widest mb-8">
+            Ingeniería de Sistemas de Alto Rendimiento
+        </div>
+        <h1 class="text-5xl md:text-8xl font-bold mb-8 tracking-tighter leading-[0.9] font-space">
+            Arquitectura Digital <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-purple-500">Sin Límites</span>
+        </h1>
+        <p class="text-slate-400 text-lg max-w-2xl mx-auto mb-12 font-light">
+            Nexus Architects diseña ecosistemas autónomos. Desde Web Engines de ultra-velocidad hasta infraestructuras de automatización en Telegram. Sin costos de mantenimiento absurdos.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-6">
+            <a href="#solutions" class="bg-white text-black px-10 py-4 rounded-xl font-bold hover:bg-violet-600 hover:text-white transition shadow-xl">Explorar Soluciones</a>
+            <a href="#process" class="glass-card px-10 py-4 rounded-xl font-bold flex items-center gap-2">
+                Sprint de 14 Días
+            </a>
+        </div>
+    </header>
+
+    <!-- Tech Stack -->
+    <div class="py-12 border-y border-white/5 bg-white/[0.01]">
+        <div class="marquee">
+            <div class="marquee-content font-space font-bold text-sm opacity-20 tracking-tighter text-violet-200">
+                <span>PYTHON 3.12</span> <span>NODE.JS</span> <span>TELEGRAM BOT API</span> <span>REACT ENGINE</span> <span>SQL ARCHITECTURE</span> <span>LUA SCRIPTING</span> <span>STRIPE PAYMENTS</span> <span>FREELANCE GLOBAL LOGISTICS</span>
+            </div>
+            <div class="marquee-content font-space font-bold text-sm opacity-20 tracking-tighter text-violet-200">
+                <span>PYTHON 3.12</span> <span>NODE.JS</span> <span>TELEGRAM BOT API</span> <span>REACT ENGINE</span> <span>SQL ARCHITECTURE</span> <span>LUA SCRIPTING</span> <span>STRIPE PAYMENTS</span> <span>FREELANCE GLOBAL LOGISTICS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bento Grid Solutions -->
+    <section id="solutions" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="bento-grid">
+            <div class="md:col-span-3 bento-item glass-card p-10 rounded-[2.5rem] flex flex-col justify-center border-l-4 border-l-violet-500" data-aos="fade-right">
+                <span class="text-violet-500 font-bold text-[10px] uppercase tracking-[0.3em]">Cero Mantenimiento</span>
+                <h3 class="text-4xl font-bold mt-4 mb-4 font-space">Telegram Enterprise Engines</h3>
+                <p class="text-slate-400 max-w-lg mb-6">Desarrollamos bots autónomos para comunidades, casinos y gestión de ventas. Sin cargos por mensaje, sin límites de Meta. Potencia pura bajo tu control.</p>
+                <div class="flex gap-4">
+                    <span class="bg-violet-500/10 text-violet-400 px-3 py-1 rounded-md text-[10px] font-bold">API OPEN SOURCE</span>
+                    <span class="bg-white/5 text-slate-400 px-3 py-1 rounded-md text-[10px] font-bold">FULL PRIVACY</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-10 rounded-[2.5rem] flex flex-col justify-between" data-aos="fade-left">
+                <div class="text-3xl text-violet-500">🌐</div>
+                <div>
+                    <h4 class="font-bold text-xl font-space">Web Engine</h4>
+                    <p class="text-slate-500 text-xs mt-2 italic">Conversión optimizada para ventas internacionales.</p>
+                </div>
+            </div>
+
+            <div class="glass-card p-10 rounded-[2.5rem]" data-aos="fade-up">
+                <h4 class="font-bold text-xl mb-2 font-space">Global Bridge</h4>
+                <p class="text-violet-500 text-[10px] uppercase tracking-widest font-bold">Cobros en USD / Crypto</p>
+                <p class="text-slate-400 text-xs mt-2">Configuración de pasarelas de pago para cobrar en cualquier parte del mundo.</p>
+            </div>
+
+            <div class="md:col-span-2 bento-item glass-card p-10 rounded-[2.5rem] flex items-center justify-between" data-aos="fade-up">
+                <div>
+                    <h4 class="font-bold text-2xl font-space">Flujos Automatizados</h4>
+                    <p class="text-slate-400 text-sm mt-2">Conectamos tus ventas con Google Sheets, Notion y CRMs automáticamente.</p>
+                </div>
+                <div class="text-4xl opacity-10 font-bold text-violet-500">FLOW</div>
+            </div>
+
+            <div class="glass-card p-10 rounded-[2.5rem] bg-purple-600/10 border-purple-500/30 text-center flex flex-col justify-center" data-aos="fade-up">
+                <h4 class="font-bold text-xl font-space italic text-purple-400">Impulso Digital</h4>
+                <p class="text-slate-400 text-[10px] mt-2 font-bold uppercase tracking-widest">Mentoría Técnica</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- METODO SECTION -->
+    <section id="process" class="py-32 px-6 max-w-7xl mx-auto" data-aos="fade-up">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-6xl font-bold font-space mb-6">Nuestro Método</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto italic">Ingeniería de precisión aplicada en cada ciclo de desarrollo.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-4 gap-8">
+            <div class="glass-card p-8 rounded-3xl border-t-2 border-t-violet-500">
+                <div class="text-2xl font-bold text-violet-500 mb-4 font-space">01</div>
+                <h4 class="text-xl font-bold mb-2">Discovery</h4>
+                <p class="text-slate-500 text-xs uppercase tracking-tighter font-black">Análisis de Infraestructura</p>
+                <p class="text-slate-400 text-sm mt-4">Auditamos tus necesidades actuales para diseñar una arquitectura escalable.</p>
+            </div>
+            <div class="glass-card p-8 rounded-3xl border-t-2 border-t-violet-500">
+                <div class="text-2xl font-bold text-violet-500 mb-4 font-space">02</div>
+                <h4 class="text-xl font-bold mb-2">Architect</h4>
+                <p class="text-slate-500 text-xs uppercase tracking-tighter font-black">Diseño de Sistemas</p>
+                <p class="text-slate-400 text-sm mt-4">Modelamos la base de datos y flujos antes de codificar.</p>
+            </div>
+            <div class="glass-card p-8 rounded-3xl border-t-2 border-t-violet-500">
+                <div class="text-2xl font-bold text-violet-500 mb-4 font-space">03</div>
+                <h4 class="text-xl font-bold mb-2">Engine</h4>
+                <p class="text-slate-500 text-xs uppercase tracking-tighter font-black">Desarrollo Core</p>
+                <p class="text-slate-400 text-sm mt-4">Construimos el motor de tu sistema utilizando stacks de alto rendimiento.</p>
+            </div>
+            <div class="glass-card p-8 rounded-3xl border-t-2 border-t-violet-500">
+                <div class="text-2xl font-bold text-violet-500 mb-4 font-space">04</div>
+                <h4 class="text-xl font-bold mb-2">Deploy</h4>
+                <p class="text-slate-500 text-xs uppercase tracking-tighter font-black">Lanzamiento</p>
+                <p class="text-slate-400 text-sm mt-4">Implementación en servidores de baja latencia con monitoreo real.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-32 px-6 text-center">
+        <div class="max-w-4xl mx-auto glass-card p-20 rounded-[4rem] border-t-4 border-t-violet-600 relative overflow-hidden">
+            <h2 class="text-5xl font-bold mb-8 leading-tight font-space">¿Hablamos de <br> tu próximo sistema?</h2>
+            <p class="text-slate-400 mb-12">Ingeniería por Ignacio - Analista en Sistemas (Escuela Da Vinci).</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://t.me/Nexus_systems1" class="bg-violet-600 text-white px-10 py-5 rounded-2xl font-black text-xl hover:bg-violet-500 transition shadow-2xl shadow-violet-900/40">TELEGRAM DIRECTO</a>
+                <a href="mailto:nachorossi1906@gmail.com" class="glass-card text-white px-10 py-5 rounded-2xl font-black text-xl hover:bg-violet-500 transition shadow-2xl">ENVIAR EMAIL</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-[10px] opacity-20 tracking-[0.5em] text-violet-200">
+        NEXUS SYSTEMS ARCHITECTS &copy; 2026
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true, duration: 1000 });</script>
+</body>
+</html>
